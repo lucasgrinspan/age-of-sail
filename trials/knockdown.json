@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "hz": 60,
+  "ticks": 6000,
+  "drill": "knockdown",
+  "launch": {
+    "scenario": "Chop",
+    "hull": "Cutter",
+    "outfit": "Standard",
+    "ships": 1,
+    "seed": 7
+  },
+  "course": 0.0,
+  "canvas": null,
+  "wake_physics": true,
+  "wind_shadows": true,
+  "deck_water": true,
+  "log": {
+    "orders": [
+      { "tick": 600, "ship": 0, "order": { "Course": 1.0471976 } },
+      { "tick": 600, "ship": 0, "order": { "Canvas": 1.0 } }
+    ],
+    "weather": [
+      {
+        "tick": 600,
+        "target": {
+          "wind": [26.83342, 7.1899924],
+          "gustiness": 0.45,
+          "fetch": 300000.0,
+          "exposure": 1.1,
+          "swell": [
+            {
+              "height": 11.0,
+              "period": 10.5,
+              "direction": [-0.0, 1.0],
+              "spread": 0.25,
+              "bandwidth": 0.25
+            },
+            {
+              "height": 6.0,
+              "period": 7.7000003,
+              "direction": [-0.0, 1.0],
+              "spread": 0.25,
+              "bandwidth": 0.25
+            }
+          ],
+          "current": [1.1500001, -0.37999994],
+          "tide": {
+            "amplitude": 0.0,
+            "period": 44714.0,
+            "phase": 1.3319547e-12,
+            "flood": [-0.0, -0.0]
+          },
+          "rain": 0.91,
+          "cloud": 0.98,
+          "storm": 1.0,
+          "sharpness": 1.0,
+          "whitecaps": 1.45
+        },
+        "seconds": 5.0,
+        "preset": null
+      }
+    ]
+  }
+}

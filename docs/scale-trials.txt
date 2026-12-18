@@ -1,0 +1,37 @@
+Trial 1024 75 fleet 12 --wakes --wind-shadows --deck-water
+1024 ships for 75s at 60 Hz in fleet, seed 12, 16 Rayon threads, wake coupling true, wind shadows true, flagship deck true
+Simulation only  mean 2.631 ms  p50 2.538  p95 3.139  p99 3.510  max 5.254  6.3x real time
+Closest centres 42.94 m  minimum waterline box clearance 12.55 m  ships [28, 0] at 44.25s  overlapping pair-ticks 0
+Mean forward speed 6.45 m/s  peak surge 10.89 m/s  sway 1.49 m/s  heave 1.37 m
+Peak roll 16.7° (ship 11 at 53.12s)  pitch 9.0°  yaw rate 9.9°/s  bow impact 2.11 m/s
+Final station offsets from median fleet motion  p50 2.8 m  p95 8.3 m  max 52.2 m
+Trial 2048 85 fleet 42 --crossing --wakes --wind-shadows --deck-water
+2048 ships for 85s at 60 Hz in fleet, seed 42, 16 Rayon threads, wake coupling true, wind shadows true, flagship deck true
+Simulation only  mean 3.462 ms  p50 3.337  p95 4.137  p99 4.504  max 6.297  4.8x real time
+Closest centres 23.44 m  minimum waterline box clearance 0.34 m  ships [0, 14] at 53.75s  overlapping pair-ticks 0
+Mean forward speed 6.45 m/s  peak surge 11.20 m/s  sway 3.27 m/s  heave 1.43 m
+Peak roll 17.6° (ship 18 at 65.92s)  pitch 9.8°  yaw rate 18.0°/s  bow impact 2.40 m/s
+Final station offsets from median fleet motion  p50 2.8 m  p95 11.3 m  max 44.2 m
+Trial 4096 115 fleet 73 --wakes --wind-shadows --deck-water
+4096 ships for 115s at 60 Hz in fleet, seed 73, 16 Rayon threads, wake coupling true, wind shadows true, flagship deck true
+Simulation only  mean 5.946 ms  p50 5.683  p95 7.420  p99 8.010  max 10.150  2.8x real time
+Closest centres 42.17 m  minimum waterline box clearance 15.16 m  ships [28, 0] at 43.80s  overlapping pair-ticks 0
+Mean forward speed 6.45 m/s  peak surge 11.11 m/s  sway 2.85 m/s  heave 1.53 m
+Peak roll 18.2° (ship 3337 at 39.43s)  pitch 9.9°  yaw rate 13.1°/s  bow impact 2.80 m/s
+Final station offsets from median fleet motion  p50 2.7 m  p95 10.3 m  max 49.7 m
+Run -s fleet --size 1920x1080 --fleet 1024 --hud --benchmark 600
+NVIDIA GeForce RTX 4060 Ti · Vulkan · 620.73.04
+fleet | 1920x1080 | 1024 ships | 600 serial frames, one 60 Hz tick each, GPU completion, no readback
+mean 10.07 ms (99.3 fps) | p50 10.03 ms | p95 10.45 ms | p99 10.84 ms | worst 11.41 ms
+Run -s fleet --size 1920x1080 --fleet 2048 --hud --benchmark 600
+NVIDIA GeForce RTX 4060 Ti · Vulkan · 620.73.04
+fleet | 1920x1080 | 2048 ships | 600 serial frames, one 60 Hz tick each, GPU completion, no readback
+mean 11.25 ms (88.9 fps) | p50 11.13 ms | p95 11.96 ms | p99 12.30 ms | worst 13.29 ms
+Run -s fleet --size 1920x1080 --fleet 4096 --hud --benchmark 600
+NVIDIA GeForce RTX 4060 Ti · Vulkan · 620.73.04
+fleet | 1920x1080 | 4096 ships | 600 serial frames, one 60 Hz tick each, GPU completion, no readback
+mean 14.42 ms (69.3 fps) | p50 14.14 ms | p95 15.79 ms | p99 16.48 ms | worst 18.70 ms
+Run -s fleet --size 1920x1080 --fleet 4096 --camera survey --zoom 3.1 --elevation -18 --hud --benchmark 600
+NVIDIA GeForce RTX 4060 Ti · Vulkan · 620.73.04
+fleet | 1920x1080 | 4096 ships | 600 serial frames, one 60 Hz tick each, GPU completion, no readback
+mean 14.60 ms (68.5 fps) | p50 14.28 ms | p95 16.07 ms | p99 17.00 ms | worst 18.75 ms

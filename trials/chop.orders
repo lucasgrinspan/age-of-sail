@@ -1,0 +1,8 @@
+# Raise the bow through the wind, steady on south, then wear round the stern.
+0 course 0
+14 helm -1
+30 course 180
+44 helm -1
+54 course 0
+64 sail 1 0
+72 sail 1 100

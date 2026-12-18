@@ -1,0 +1,9 @@
+[package]
+name = "shipwright"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+glam.workspace = true
+bytemuck.workspace = true
+vessel.workspace = true

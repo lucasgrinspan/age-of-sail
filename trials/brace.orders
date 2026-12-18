@@ -1,0 +1,8 @@
+# Windward Run · Leave the helmsman steering north. Back only the
+# main course, shorten it, hand the yard back to the crew, then reset.
+0 course 0
+5 trim 6 -38
+9 trim 6 46
+14 sail 6 24
+19 trim 6 auto
+23 sail 6 100

@@ -1,0 +1,72 @@
+Run -s calm --size 1920x1080 --hud --benchmark 600
+NVIDIA GeForce RTX 4060 Ti · Vulkan · 620.73.04
+calm | 1920x1080 | 1 ship | 600 serial frames, one 60 Hz tick each, GPU completion, no readback
+mean 8.55 ms (117.0 fps) | p50 8.53 ms | p95 8.93 ms | p99 9.11 ms | worst 9.52 ms
+Run -s chop --size 1920x1080 --hud --benchmark 600
+NVIDIA GeForce RTX 4060 Ti · Vulkan · 620.73.04
+chop | 1920x1080 | 1 ship | 600 serial frames, one 60 Hz tick each, GPU completion, no readback
+mean 5.70 ms (175.3 fps) | p50 5.70 ms | p95 6.05 ms | p99 6.23 ms | worst 7.07 ms
+Run -s swell --size 1920x1080 --hud --benchmark 600
+NVIDIA GeForce RTX 4060 Ti · Vulkan · 620.73.04
+swell | 1920x1080 | 1 ship | 600 serial frames, one 60 Hz tick each, GPU completion, no readback
+mean 6.18 ms (161.7 fps) | p50 6.16 ms | p95 6.39 ms | p99 6.64 ms | worst 7.27 ms
+Run -s storm --size 1920x1080 --hud --benchmark 600
+NVIDIA GeForce RTX 4060 Ti · Vulkan · 620.73.04
+storm | 1920x1080 | 1 ship | 600 serial frames, one 60 Hz tick each, GPU completion, no readback
+mean 6.40 ms (156.3 fps) | p50 6.27 ms | p95 7.22 ms | p99 7.47 ms | worst 7.55 ms
+Run -s night --size 1920x1080 --hud --benchmark 600
+NVIDIA GeForce RTX 4060 Ti · Vulkan · 620.73.04
+night | 1920x1080 | 1 ship | 600 serial frames, one 60 Hz tick each, GPU completion, no readback
+mean 5.58 ms (179.4 fps) | p50 5.55 ms | p95 5.94 ms | p99 6.08 ms | worst 6.14 ms
+Run -s crossing --size 1920x1080 --hud --benchmark 600
+NVIDIA GeForce RTX 4060 Ti · Vulkan · 620.73.04
+crossing | 1920x1080 | 2 ships | 600 serial frames, one 60 Hz tick each, GPU completion, no readback
+mean 5.53 ms (181.0 fps) | p50 5.49 ms | p95 5.91 ms | p99 6.10 ms | worst 6.43 ms
+Run -s lee --size 1920x1080 --hud --benchmark 600
+NVIDIA GeForce RTX 4060 Ti · Vulkan · 620.73.04
+lee | 1920x1080 | 2 ships | 600 serial frames, one 60 Hz tick each, GPU completion, no readback
+mean 6.37 ms (157.1 fps) | p50 6.34 ms | p95 6.76 ms | p99 6.90 ms | worst 7.11 ms
+Run -s fleet --size 1920x1080 --hud --benchmark 600
+NVIDIA GeForce RTX 4060 Ti · Vulkan · 620.73.04
+fleet | 1920x1080 | 72 ships | 600 serial frames, one 60 Hz tick each, GPU completion, no readback
+mean 7.76 ms (128.8 fps) | p50 7.77 ms | p95 8.10 ms | p99 8.32 ms | worst 9.07 ms
+Run -s race --chart --demo --size 1920x1080 --hud --benchmark 600
+NVIDIA GeForce RTX 4060 Ti · Vulkan · 620.73.04
+race | 1920x1080 | 1 ship | 600 serial frames, one 60 Hz tick each, GPU completion, no readback
+mean 9.94 ms (100.6 fps) | p50 9.97 ms | p95 10.15 ms | p99 10.41 ms | worst 10.72 ms
+Run -s race --course 334 --time 40 --orbit 56 --size 1920x1080 --hud --benchmark 600
+NVIDIA GeForce RTX 4060 Ti · Vulkan · 620.73.04
+race | 1920x1080 | 1 ship | 600 serial frames, one 60 Hz tick each, GPU completion, no readback
+mean 10.52 ms (95.0 fps) | p50 10.51 ms | p95 10.97 ms | p99 11.10 ms | worst 11.88 ms
+Run -s storm --camera bow --time 27 --elevation 24 --orbit -47 --zoom 1.12 --size 1920x1080 --hud --benchmark 600
+NVIDIA GeForce RTX 4060 Ti · Vulkan · 620.73.04
+storm | 1920x1080 | 1 ship | 600 serial frames, one 60 Hz tick each, GPU completion, no readback
+mean 5.88 ms (170.0 fps) | p50 5.92 ms | p95 6.35 ms | p99 6.60 ms | worst 7.30 ms
+Run -s fleet --size 1920x1080 --fleet 512 --hud --benchmark 600
+NVIDIA GeForce RTX 4060 Ti · Vulkan · 620.73.04
+fleet | 1920x1080 | 512 ships | 600 serial frames, one 60 Hz tick each, GPU completion, no readback
+mean 9.04 ms (110.6 fps) | p50 9.00 ms | p95 9.35 ms | p99 9.60 ms | worst 10.26 ms
+Run -s fleet --size 1920x1080 --fleet 512 --wake-physics false --wind-shadows false --deck-water false --hud --benchmark 600
+NVIDIA GeForce RTX 4060 Ti · Vulkan · 620.73.04
+fleet | 1920x1080 | 512 ships | 600 serial frames, one 60 Hz tick each, GPU completion, no readback
+mean 7.69 ms (130.0 fps) | p50 7.66 ms | p95 8.15 ms | p99 8.36 ms | worst 8.94 ms
+Run -s fleet --size 1920x1080 --fleet 512 --camera survey --zoom 2.9 --hud --benchmark 600
+NVIDIA GeForce RTX 4060 Ti · Vulkan · 620.73.04
+fleet | 1920x1080 | 512 ships | 600 serial frames, one 60 Hz tick each, GPU completion, no readback
+mean 8.96 ms (111.6 fps) | p50 8.94 ms | p95 9.29 ms | p99 9.48 ms | worst 10.31 ms
+Run -s storm --size 1920x1080 --fleet 512 --hud --benchmark 600
+NVIDIA GeForce RTX 4060 Ti · Vulkan · 620.73.04
+storm | 1920x1080 | 512 ships | 600 serial frames, one 60 Hz tick each, GPU completion, no readback
+mean 9.09 ms (110.1 fps) | p50 8.97 ms | p95 9.93 ms | p99 10.31 ms | worst 11.08 ms
+Run -s storm --size 2560x1440 --hud --benchmark 600
+NVIDIA GeForce RTX 4060 Ti · Vulkan · 620.73.04
+storm | 2560x1440 | 1 ship | 600 serial frames, one 60 Hz tick each, GPU completion, no readback
+mean 8.16 ms (122.6 fps) | p50 7.99 ms | p95 9.01 ms | p99 9.30 ms | worst 10.19 ms
+Run -s storm --size 3840x2160 --hud --benchmark 600
+NVIDIA GeForce RTX 4060 Ti · Vulkan · 620.73.04
+storm | 3840x2160 | 1 ship | 600 serial frames, one 60 Hz tick each, GPU completion, no readback
+mean 12.99 ms (77.0 fps) | p50 12.73 ms | p95 14.99 ms | p99 15.25 ms | worst 15.51 ms
+Run -s storm --camera beam --time 25 --orbit -203 --pan 2.3 --zoom 0.89 --no-flash --size 3840x2160 --hud --benchmark 600
+NVIDIA GeForce RTX 4060 Ti · Vulkan · 620.73.04
+storm | 3840x2160 | 1 ship | 600 serial frames, one 60 Hz tick each, GPU completion, no readback
+mean 10.41 ms (96.1 fps) | p50 10.26 ms | p95 11.69 ms | p99 13.65 ms | worst 13.86 ms

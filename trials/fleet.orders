@@ -1,0 +1,5 @@
+# Steer across the column on a shallow angle and return to the original heading.
+0 canvas 75
+14 course 13
+34 course 348
+54 course 0
